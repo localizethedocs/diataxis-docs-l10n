@@ -37,9 +37,9 @@
     "branch" : "main",
     "commit" : 
     {
-      "date" : "2026-08-01 13:54:03 +0200",
-      "hash" : "0c9022ecbd82f8cd42069886faae40cd91eb8995",
-      "title" : "Merge branch 'main' of github.com:evildmp/diataxis-documentation-framework"
+      "date" : "2026-12-25 13:22:29 +0000",
+      "hash" : "7947695353ecf47dca79013c808190c3b01f0cfb",
+      "title" : "Fixed Chinese translation error"
     }
   },
   "type" : "branch",

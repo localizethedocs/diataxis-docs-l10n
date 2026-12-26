@@ -381,7 +381,7 @@ VERSION=main
 git clone --recurse-submodule https://github.com/localizethedocs/diataxis-docs-l10n.git
 cd diataxis-docs-l10n
 cmake --preset ${LANGUAGE} -DVERSION=${VERSION}
-cmake --build --preset /${LANGUAGE}
+cmake --build --preset ${LANGUAGE}
 ```
 
 You can switch to other available languages and versions by the flyout navigation menu.

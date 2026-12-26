@@ -1,0 +1,190 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) Daniele Procida
+# This file is distributed under the same license as the Diátaxis package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Diátaxis main\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-26 14:28+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../../source/news.rst:2
+msgid "News & Updates"
+msgstr ""
+
+#: ../../../source/news.rst:-1
+msgid "<section id=\"news-new-chinese-translation\" class=\"news-item\">"
+msgstr ""
+
+#: ../../../source/news.rst:-1
+msgid "<div class=\"sidebar-block\">"
+msgstr ""
+
+#: ../../../source/news.rst:-1
+msgid ""
+"<h2>New Chinese translation<a class=\"headerlink\" href=\"#news-new-chinese-"
+"translation\" title=\"Link to this heading\">¶</a></h2>"
+msgstr ""
+
+#: ../../../source/news.rst:-1
+msgid "20 December 2026"
+msgstr ""
+
+#: ../../../source/news.rst:-1
+msgid "</div>"
+msgstr ""
+
+#: ../../../source/news.rst:7
+msgid ""
+"`Yufei Li <https://yufeiminds.com>`_ has done a huge amount of work to "
+"produce a Chinese translation, and it's finally available."
+msgstr ""
+
+#: ../../../source/news.rst:9
+msgid ""
+"In doing so, he also had to create a new Sphinx extension to handle spaces "
+"in Chinese/Japanese/Korean Sphinx markup: `GitHub <https://github.com/"
+"yufeiminds/sphinx-cjk-aware>`_."
+msgstr ""
+
+#: ../../../source/news.rst:11
+msgid ""
+"The problem is that for inline markup such as ``*`` (for emphasis) to work "
+"in Sphinx, it must be surrounded by a recognised delimiter (whitespace or "
+"punctuation). That's not how Chinese and Japanese work; they should not have "
+"spaces around the characters."
+msgstr ""
+
+#: ../../../source/news.rst:13
+msgid "For example, ``即它 <em>为什么</em> 有效`` is not correct."
+msgstr ""
+
+#: ../../../source/news.rst:15
+msgid ""
+"sphinx-cjk-aware allows the author to write ``即它 *为什么* 有效`` and "
+"produces the correct output: ``即它<em>为什么</em>有效``."
+msgstr ""
+
+#: ../../../source/news.rst:17
+msgid ""
+"`sphinx-cjk-aware on PyPI <https://pypi.org/project/sphinx-cjk-aware/>`_"
+msgstr ""
+
+#: ../../../source/news.rst:18
+msgid ""
+"`sphinx-cjk-aware documentation <https://yufeiminds.github.io/sphinx-cjk-"
+"aware/index.html>`_"
+msgstr ""
+
+#: ../../../source/news.rst:20
+msgid "Thank you for the magnificent work!"
+msgstr ""
+
+#: ../../../source/news.rst:-1
+msgid "</section>"
+msgstr ""
+
+#: ../../../source/news.rst:-1
+msgid "<section id=\"news-content-updates\" class=\"news-item\">"
+msgstr ""
+
+#: ../../../source/news.rst:-1
+msgid ""
+"<h2>Content updates<a class=\"headerlink\" href=\"#news-content-updates\" "
+"title=\"Link to this heading\">¶</a></h2>"
+msgstr ""
+
+#: ../../../source/news.rst:25
+msgid ""
+"I have done a lot of work on wording used in multiple places (starting with "
+"diagrams) to tighten up the expression of key ideas."
+msgstr ""
+
+#: ../../../source/news.rst:27
+msgid "The :doc:`foundations` page has been almost completely rewritten."
+msgstr ""
+
+#: ../../../source/news.rst:-1
+msgid "<section id=\"news-multiple-site-improvements\" class=\"news-item\">"
+msgstr ""
+
+#: ../../../source/news.rst:-1
+msgid ""
+"<h2>Multiple site improvements<a class=\"headerlink\" href=\"#news-multiple-"
+"site-improvements\" title=\"Link to this heading\">¶</a></h2>"
+msgstr ""
+
+#: ../../../source/news.rst:32
+msgid ""
+"**Better diagrams** - previously, the diagrams used in the site were images. "
+"That wasn't particularly accessible, and was awkward for translated versions "
+"(they just used the English diagrams)."
+msgstr ""
+
+#: ../../../source/news.rst:34
+msgid ""
+"Now the diagrams are pure HTML/CSS, and can be translated. "
+"See :doc:`foundations` for some examples."
+msgstr ""
+
+#: ../../../source/news.rst:36
+msgid "Diagrams are generated programmatically by a new Sphinx extension."
+msgstr ""
+
+#: ../../../source/news.rst:38
+msgid "**Dark mode** has been improved."
+msgstr ""
+
+#: ../../../source/news.rst:-1
+msgid "<section id=\"news-new-atom-feed\" class=\"news-item\">"
+msgstr ""
+
+#: ../../../source/news.rst:-1
+msgid ""
+"<h2>New atom feed<a class=\"headerlink\" href=\"#news-new-atom-feed\" "
+"title=\"Link to this heading\">¶</a></h2>"
+msgstr ""
+
+#: ../../../source/news.rst:-1
+msgid "6 August 2026"
+msgstr ""
+
+#: ../../../source/news.rst:43
+msgid "Added an atom feed, https://diataxis.fr/atom.xml."
+msgstr ""
+
+#: ../../../source/news.rst:-1
+msgid "<section id=\"news-polish-translation\" class=\"news-item\">"
+msgstr ""
+
+#: ../../../source/news.rst:-1
+msgid ""
+"<h2>Polish translation<a class=\"headerlink\" href=\"#news-polish-"
+"translation\" title=\"Link to this heading\">¶</a></h2>"
+msgstr ""
+
+#: ../../../source/news.rst:-1
+msgid "4 August 2026"
+msgstr ""
+
+#: ../../../source/news.rst:48
+msgid ""
+"`Diátaxis is now available in Polish <https://diataxis.fr/pl>`_, courtesy of "
+"the translation efforts of `Piotr Nawrot <https://piotrnawrot.com/>`_."
+msgstr ""
+
+#: ../../../source/news.rst:50
+msgid "Other translations are in progress."
+msgstr ""
+
+#: ../../../source/news.rst:52
+msgid ":doc:`More information about translating Diátaxis <translation>`"
+msgstr ""

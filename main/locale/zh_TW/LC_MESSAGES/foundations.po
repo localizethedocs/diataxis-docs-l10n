@@ -464,19 +464,19 @@ msgstr ""
 
 #: ../../../source/foundations.rst:162
 msgid "Tutorials"
-msgstr ""
+msgstr "教學"
 
 #: ../../../source/foundations.rst:163
 msgid "How-to guides"
-msgstr ""
+msgstr "操作指南"
 
 #: ../../../source/foundations.rst:164
 msgid "Reference"
-msgstr ""
+msgstr "參考"
 
 #: ../../../source/foundations.rst:165
 msgid "Explanation"
-msgstr ""
+msgstr "解釋"
 
 #: ../../../source/foundations.rst:167
 msgid "Learning-oriented"

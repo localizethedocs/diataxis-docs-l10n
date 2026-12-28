@@ -43,7 +43,7 @@ msgstr ""
 
 #: ../../../source/tutorials-how-to.rst:15
 msgid "Tutorials and how-to guides"
-msgstr ""
+msgstr "教學與操作指南"
 
 #: ../../../source/tutorials-how-to.rst:15
 msgid ""
@@ -54,11 +54,11 @@ msgstr ""
 
 #: ../../../source/tutorials-how-to.rst:15
 msgid "Tutorials"
-msgstr ""
+msgstr "教學"
 
 #: ../../../source/tutorials-how-to.rst:16
 msgid "How-to guides"
-msgstr ""
+msgstr "操作指南"
 
 #: ../../../source/tutorials-how-to.rst:18
 msgid "Learning-oriented"

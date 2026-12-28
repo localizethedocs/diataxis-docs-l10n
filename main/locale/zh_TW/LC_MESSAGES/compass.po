@@ -38,19 +38,19 @@ msgstr ""
 
 #: ../../../source/snippets/diagram.rst:12
 msgid "Tutorials"
-msgstr ""
+msgstr "教學"
 
 #: ../../../source/snippets/diagram.rst:13
 msgid "How-to guides"
-msgstr ""
+msgstr "操作指南"
 
 #: ../../../source/snippets/diagram.rst:14
 msgid "Reference"
-msgstr ""
+msgstr "參考"
 
 #: ../../../source/snippets/diagram.rst:15
 msgid "Explanation"
-msgstr ""
+msgstr "解釋"
 
 #: ../../../source/snippets/diagram.rst:17
 msgid "Learning-oriented"
@@ -241,6 +241,3 @@ msgid ""
 "And try applying them close-up, at the level of sentences and words, or from "
 "a wider perspective, considering an entire document."
 msgstr ""
-
-#~ msgid "Do I want to *x* or *y*?"
-#~ msgstr "我想要 *x* 還是 *y*\\ ？"

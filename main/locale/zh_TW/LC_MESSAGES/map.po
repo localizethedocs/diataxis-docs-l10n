@@ -45,22 +45,22 @@ msgstr ""
 #: ../../../source/map.rst:138 ../../../source/map.rst:178
 #: ../../../source/snippets/diagram.rst:15
 msgid "Tutorials"
-msgstr ""
+msgstr "教學"
 
 #: ../../../source/map.rst:139 ../../../source/map.rst:179
 #: ../../../source/snippets/diagram.rst:16
 msgid "How-to guides"
-msgstr ""
+msgstr "操作指南"
 
 #: ../../../source/map.rst:140 ../../../source/map.rst:180
 #: ../../../source/snippets/diagram.rst:17
 msgid "Reference"
-msgstr ""
+msgstr "參考"
 
 #: ../../../source/map.rst:141 ../../../source/map.rst:181
 #: ../../../source/snippets/diagram.rst:18
 msgid "Explanation"
-msgstr ""
+msgstr "解釋"
 
 #: ../../../source/map.rst:143 ../../../source/map.rst:183
 #: ../../../source/snippets/diagram.rst:20

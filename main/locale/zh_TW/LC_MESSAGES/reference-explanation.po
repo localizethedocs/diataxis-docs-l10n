@@ -38,7 +38,7 @@ msgstr ""
 
 #: ../../../source/reference-explanation.rst:13
 msgid "Reference and explanation"
-msgstr ""
+msgstr "參考與解釋"
 
 #: ../../../source/reference-explanation.rst:13
 msgid ""
@@ -49,11 +49,11 @@ msgstr ""
 
 #: ../../../source/reference-explanation.rst:13
 msgid "Reference"
-msgstr ""
+msgstr "參考"
 
 #: ../../../source/reference-explanation.rst:14
 msgid "Explanation"
-msgstr ""
+msgstr "解釋"
 
 #: ../../../source/reference-explanation.rst:15
 msgid "Information-oriented"

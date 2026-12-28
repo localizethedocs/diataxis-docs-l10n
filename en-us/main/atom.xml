@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Diátaxis</title>
+  <link rel="self" href="https://diataxis.fr/en_US/atom.xml" />
+  <link rel="alternate" href="https://diataxis.fr/en_US/news.html" />
+  <id>tag:diataxis.fr,2026-01-01:en_US:feed</id>
+  <updated>2026-12-20T00:00:00Z</updated>
+  <author>
+    <name>Daniele Procida</name>
+  </author>
+  <entry>
+    <title>New Chinese translation</title>
+    <link href="https://diataxis.fr/en_US/news.html#news-new-chinese-translation" />
+    <id>tag:diataxis.fr,2026-12-20:en_US:new-chinese-translation</id>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <published>2026-12-20T00:00:00Z</published>
+    <author>
+      <name>Daniele Procida</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;a class="reference external" href="https://yufeiminds.com"&gt;Yufei Li&lt;/a&gt; has done a huge amount of work to produce a Chinese translation, and it’s finally available.&lt;/p&gt;
+&lt;p&gt;In doing so, he also had to create a new Sphinx extension to handle spaces in Chinese/Japanese/Korean Sphinx markup: &lt;a class="reference external" href="https://github.com/yufeiminds/sphinx-cjk-aware"&gt;GitHub&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;The problem is that for inline markup such as &lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;*&lt;/span&gt;&lt;/code&gt; (for emphasis) to work in Sphinx, it must be surrounded by a recognised delimiter (whitespace or punctuation). That’s not how Chinese and Japanese work; they should not have spaces around the characters.&lt;/p&gt;
+&lt;p&gt;For example, &lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;即它&lt;/span&gt; &lt;span class="pre"&gt;&lt;em&gt;为什么&lt;/em&gt;&lt;/span&gt; &lt;span class="pre"&gt;有效&lt;/span&gt;&lt;/code&gt; is not correct.&lt;/p&gt;
+&lt;p&gt;sphinx-cjk-aware allows the author to write &lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;即它&lt;/span&gt; &lt;span class="pre"&gt;*为什么*&lt;/span&gt; &lt;span class="pre"&gt;有效&lt;/span&gt;&lt;/code&gt; and produces the correct output: &lt;code class="docutils literal notranslate"&gt;&lt;span class="pre"&gt;即它&lt;em&gt;为什么&lt;/em&gt;有效&lt;/span&gt;&lt;/code&gt;.&lt;/p&gt;
+&lt;ul class="simple"&gt;
+&lt;li&gt;&lt;p&gt;&lt;a class="reference external" href="https://pypi.org/project/sphinx-cjk-aware/"&gt;sphinx-cjk-aware on PyPI&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;&lt;a class="reference external" href="https://yufeiminds.github.io/sphinx-cjk-aware/index.html"&gt;sphinx-cjk-aware documentation&lt;/a&gt;&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Thank you for the magnificent work!&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <title>Content updates</title>
+    <link href="https://diataxis.fr/en_US/news.html#news-content-updates" />
+    <id>tag:diataxis.fr,2026-12-20:en_US:content-updates</id>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <published>2026-12-20T00:00:00Z</published>
+    <author>
+      <name>Daniele Procida</name>
+    </author>
+    <content type="html">&lt;p&gt;I have done a lot of work on wording used in multiple places (starting with diagrams) to tighten up the expression of key ideas.&lt;/p&gt;
+&lt;p&gt;The &lt;a class="reference internal" href="https://diataxis.fr/foundations/"&gt;&lt;span class="doc"&gt;Foundations&lt;/span&gt;&lt;/a&gt; page has been almost completely rewritten.&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <title>Multiple site improvements</title>
+    <link href="https://diataxis.fr/en_US/news.html#news-multiple-site-improvements" />
+    <id>tag:diataxis.fr,2026-12-20:en_US:multiple-site-improvements</id>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <published>2026-12-20T00:00:00Z</published>
+    <author>
+      <name>Daniele Procida</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Better diagrams&lt;/strong&gt; - previously, the diagrams used in the site were images. That wasn’t particularly accessible, and was awkward for translated versions (they just used the English diagrams).&lt;/p&gt;
+&lt;p&gt;Now the diagrams are pure HTML/CSS, and can be translated. See &lt;a class="reference internal" href="https://diataxis.fr/foundations/"&gt;&lt;span class="doc"&gt;Foundations&lt;/span&gt;&lt;/a&gt; for some examples.&lt;/p&gt;
+&lt;p&gt;Diagrams are generated programmatically by a new Sphinx extension.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Dark mode&lt;/strong&gt; has been improved.&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <title>New atom feed</title>
+    <link href="https://diataxis.fr/en_US/news.html#news-new-atom-feed" />
+    <id>tag:diataxis.fr,2026-08-06:en_US:new-atom-feed</id>
+    <updated>2026-08-06T00:00:00Z</updated>
+    <published>2026-08-06T00:00:00Z</published>
+    <author>
+      <name>Daniele Procida</name>
+    </author>
+    <content type="html">&lt;p&gt;Added an atom feed, &lt;a class="reference external" href="https://diataxis.fr/atom.xml"&gt;https://diataxis.fr/atom.xml&lt;/a&gt;.&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <title>Polish translation</title>
+    <link href="https://diataxis.fr/en_US/news.html#news-polish-translation" />
+    <id>tag:diataxis.fr,2026-08-04:en_US:polish-translation</id>
+    <updated>2026-08-04T00:00:00Z</updated>
+    <published>2026-08-04T00:00:00Z</published>
+    <author>
+      <name>Daniele Procida</name>
+    </author>
+    <content type="html">&lt;p&gt;&lt;a class="reference external" href="https://diataxis.fr/pl"&gt;Diátaxis is now available in Polish&lt;/a&gt;, courtesy of the translation efforts of &lt;a class="reference external" href="https://piotrnawrot.com/"&gt;Piotr Nawrot&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Other translations are in progress.&lt;/p&gt;
+&lt;p&gt;&lt;a class="reference internal" href="https://diataxis.fr/translation/"&gt;&lt;span class="doc"&gt;More information about translating Diátaxis&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;
+</content>
+  </entry>
+</feed>

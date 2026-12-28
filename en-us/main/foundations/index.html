@@ -1,0 +1,550 @@
+<!doctype html>
+<html class="no-js" lang="en-US" data-content_root="../">
+  <head><meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="alternate" type="application/atom+xml" title="Diátaxis" href="https://diataxis.fr/en_US/atom.xml"/><link rel="index" title="Index" href="../genindex/"><link rel="search" title="Search" href="../search/"><link rel="next" title="The map" href="../map/"><link rel="prev" title="Understanding Diátaxis" href="../theory/">
+        <link rel="canonical" href="https://projects.localizethedocs.org/diataxis-docs-l10n/foundations/">
+
+    <link rel="shortcut icon" href="../_static/favicon.png"><!-- Generated with Sphinx 9.1.0 and Furo 2025.12.19 -->
+        <title>Foundations - Diátaxis</title>
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=d111a655" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/furo.css?v=7bdb33bb" />
+    <link rel="stylesheet" type="text/css" href="../_static/diataxis-diagram.css?v=31a18933" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/furo-extensions.css?v=8dab3a3b" />
+    <link rel="stylesheet" type="text/css" href="../_static/diataxis.css?v=6c4298ef" />
+    <link rel="stylesheet" type="text/css" href="../_static/skia-font.css?v=8d275f10" />
+    
+    
+
+
+<style>
+  body {
+    --color-code-background: #f2f2f2;
+  --color-code-foreground: #1e1e1e;
+  --color-background-secondary: #fff;
+  --color-sidebar-background-border: none;
+  
+  }
+  @media not print {
+    body[data-theme="dark"] {
+      --color-code-background: #202020;
+  --color-code-foreground: #d0d0d0;
+  --color-background-secondary: #000;
+  --color-foreground-primary: #eee;
+  
+    }
+    @media (prefers-color-scheme: dark) {
+      body:not([data-theme="light"]) {
+        --color-code-background: #202020;
+  --color-code-foreground: #d0d0d0;
+  --color-background-secondary: #000;
+  --color-foreground-primary: #eee;
+  
+      }
+    }
+  }
+</style>
+
+<script type="text/javascript" src="../ltd-provenance.js"></script>
+<script type="text/javascript" src="../ltd-current.js"></script>
+<script type="text/javascript" src="../../../ltd-config.js"></script>
+<script type="text/javascript" src="../../../ltd-flyout.js"></script>
+</head>
+  <body>
+    
+    <script>
+      document.body.dataset.theme = localStorage.getItem("theme") || "auto";
+    </script>
+    
+
+<svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
+  <symbol id="svg-toc" viewBox="0 0 24 24">
+    <title>Contents</title>
+    <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 1024 1024">
+      <path d="M408 442h480c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8H408c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8zm-8 204c0 4.4 3.6 8 8 8h480c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8H408c-4.4 0-8 3.6-8 8v56zm504-486H120c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zm0 632H120c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zM115.4 518.9L271.7 642c5.8 4.6 14.4.5 14.4-6.9V388.9c0-7.4-8.5-11.5-14.4-6.9L115.4 505.1a8.74 8.74 0 0 0 0 13.8z"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-menu" viewBox="0 0 24 24">
+    <title>Menu</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather-menu">
+      <line x1="3" y1="12" x2="21" y2="12"></line>
+      <line x1="3" y1="6" x2="21" y2="6"></line>
+      <line x1="3" y1="18" x2="21" y2="18"></line>
+    </svg>
+  </symbol>
+  <symbol id="svg-arrow-right" viewBox="0 0 24 24">
+    <title>Expand</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather-chevron-right">
+      <polyline points="9 18 15 12 9 6"></polyline>
+    </svg>
+  </symbol>
+  <symbol id="svg-sun" viewBox="0 0 24 24">
+    <title>Light mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="feather-sun">
+      <circle cx="12" cy="12" r="5"></circle>
+      <line x1="12" y1="1" x2="12" y2="3"></line>
+      <line x1="12" y1="21" x2="12" y2="23"></line>
+      <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+      <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+      <line x1="1" y1="12" x2="3" y2="12"></line>
+      <line x1="21" y1="12" x2="23" y2="12"></line>
+      <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+      <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+    </svg>
+  </symbol>
+  <symbol id="svg-moon" viewBox="0 0 24 24">
+    <title>Dark mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-moon">
+      <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+      <path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454z" />
+    </svg>
+  </symbol>
+  <symbol id="svg-sun-with-moon" viewBox="0 0 24 24">
+    <title>Auto light/dark, in light mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+      class="icon-custom-derived-from-feather-sun-and-tabler-moon">
+      <path style="opacity: 50%" d="M 5.411 14.504 C 5.471 14.504 5.532 14.504 5.591 14.504 C 3.639 16.319 4.383 19.569 6.931 20.352 C 7.693 20.586 8.512 20.551 9.25 20.252 C 8.023 23.207 4.056 23.725 2.11 21.184 C 0.166 18.642 1.702 14.949 4.874 14.536 C 5.051 14.512 5.231 14.5 5.411 14.5 L 5.411 14.504 Z"/>
+      <line x1="14.5" y1="3.25" x2="14.5" y2="1.25"/>
+      <line x1="14.5" y1="15.85" x2="14.5" y2="17.85"/>
+      <line x1="10.044" y1="5.094" x2="8.63" y2="3.68"/>
+      <line x1="19" y1="14.05" x2="20.414" y2="15.464"/>
+      <line x1="8.2" y1="9.55" x2="6.2" y2="9.55"/>
+      <line x1="20.8" y1="9.55" x2="22.8" y2="9.55"/>
+      <line x1="10.044" y1="14.006" x2="8.63" y2="15.42"/>
+      <line x1="19" y1="5.05" x2="20.414" y2="3.636"/>
+      <circle cx="14.5" cy="9.55" r="3.6"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-moon-with-sun" viewBox="0 0 24 24">
+    <title>Auto light/dark, in dark mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+      class="icon-custom-derived-from-feather-sun-and-tabler-moon">
+      <path d="M 8.282 7.007 C 8.385 7.007 8.494 7.007 8.595 7.007 C 5.18 10.184 6.481 15.869 10.942 17.24 C 12.275 17.648 13.706 17.589 15 17.066 C 12.851 22.236 5.91 23.143 2.505 18.696 C -0.897 14.249 1.791 7.786 7.342 7.063 C 7.652 7.021 7.965 7 8.282 7 L 8.282 7.007 Z"/>
+      <line style="opacity: 50%" x1="18" y1="3.705" x2="18" y2="2.5"/>
+      <line style="opacity: 50%" x1="18" y1="11.295" x2="18" y2="12.5"/>
+      <line style="opacity: 50%" x1="15.316" y1="4.816" x2="14.464" y2="3.964"/>
+      <line style="opacity: 50%" x1="20.711" y1="10.212" x2="21.563" y2="11.063"/>
+      <line style="opacity: 50%" x1="14.205" y1="7.5" x2="13.001" y2="7.5"/>
+      <line style="opacity: 50%" x1="21.795" y1="7.5" x2="23" y2="7.5"/>
+      <line style="opacity: 50%" x1="15.316" y1="10.184" x2="14.464" y2="11.036"/>
+      <line style="opacity: 50%" x1="20.711" y1="4.789" x2="21.563" y2="3.937"/>
+      <circle style="opacity: 50%" cx="18" cy="7.5" r="2.169"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-pencil" viewBox="0 0 24 24">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-pencil-code">
+      <path d="M4 20h4l10.5 -10.5a2.828 2.828 0 1 0 -4 -4l-10.5 10.5v4" />
+      <path d="M13.5 6.5l4 4" />
+      <path d="M20 21l2 -2l-2 -2" />
+      <path d="M17 17l-2 2l2 2" />
+    </svg>
+  </symbol>
+  <symbol id="svg-eye" viewBox="0 0 24 24">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-eye-code">
+      <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+      <path d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" />
+      <path
+        d="M11.11 17.958c-3.209 -.307 -5.91 -2.293 -8.11 -5.958c2.4 -4 5.4 -6 9 -6c3.6 0 6.6 2 9 6c-.21 .352 -.427 .688 -.647 1.008" />
+      <path d="M20 21l2 -2l-2 -2" />
+      <path d="M17 17l-2 2l2 2" />
+    </svg>
+  </symbol>
+</svg>
+
+<input type="checkbox" class="sidebar-toggle" name="__navigation" id="__navigation" aria-label="Toggle site navigation sidebar">
+<input type="checkbox" class="sidebar-toggle" name="__toc" id="__toc" aria-label="Toggle table of contents sidebar">
+<label class="overlay sidebar-overlay" for="__navigation"></label>
+<label class="overlay toc-overlay" for="__toc"></label>
+
+<a class="skip-to-content muted-link" href="#furo-main-content">Skip to content</a>
+
+
+
+<div class="page">
+  <header class="mobile-header">
+    <div class="header-left">
+      <label class="nav-overlay-icon" for="__navigation">
+        <span class="icon"><svg><use href="#svg-menu"></use></svg></span>
+      </label>
+    </div>
+    <div class="header-center">
+      <a href="../"><div class="brand">Diátaxis</div></a>
+    </div>
+    <div class="header-right">
+      <div class="theme-toggle-container theme-toggle-header">
+        <button class="theme-toggle" aria-label="Toggle Light / Dark / Auto color theme">
+          <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+          <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+          <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+          <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+        </button>
+      </div>
+      <label class="toc-overlay-icon toc-header-icon" for="__toc">
+        <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+      </label>
+    </div>
+  </header>
+  <aside class="sidebar-drawer">
+    <div class="sidebar-container">
+      
+      <div class="sidebar-sticky"><div class="sidebar-scroll"><a class="sidebar-brand" href="../">
+  
+  <span class="sidebar-brand-text">Diátaxis</span>
+  
+</a><div class="sidebar-tree">
+  <ul>
+<li class="toctree-l1"><a class="reference internal" href="../">Home</a></li>
+</ul>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../start-here/">Start here</a></li>
+</ul>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../application/">Applying Diátaxis</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../tutorials/">Tutorials</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../how-to-guides/">How-to guides</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../reference/">Reference</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../explanation/">Explanation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../compass/">The compass</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../how-to-use-diataxis/">Workflow</a></li>
+</ul>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../theory/">Understanding Diátaxis</a></li>
+<li class="toctree-l1 current current-page"><a class="current reference internal" href="#">Foundations</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../map/">The map</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../quality/">Quality</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../tutorials-how-to/">Tutorials and how-to guides</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../reference-explanation/">Reference and explanation</a></li>
+</ul>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../translation/">Help translate Diátaxis</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../colophon/">Colophon</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../news/">News &amp; Updates</a></li>
+</ul>
+
+</div><form class="sidebar-search-container" method="get" action="../search/" role="search">
+  <input class="sidebar-search" placeholder="Search" name="q" aria-label="Search">
+  <input type="hidden" name="check_keywords" value="yes">
+  <input type="hidden" name="area" value="default">
+</form>
+<div id="searchbox"></div>
+</div>
+      </div>
+      
+    </div>
+  </aside>
+  <div class="main">
+    <div class="content">
+      <div class="article-container">
+        <a href="#" class="back-to-top muted-link">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8v12z"></path>
+          </svg>
+          <span>Back to top</span>
+        </a>
+        <div class="content-icon-container">
+          <div class="theme-toggle-container theme-toggle-content">
+            <button class="theme-toggle" aria-label="Toggle Light / Dark / Auto color theme">
+              <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+              <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+              <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+              <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+            </button>
+          </div>
+          <label class="toc-overlay-icon toc-content-icon" for="__toc">
+            <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+          </label>
+        </div>
+        <article role="main" id="furo-main-content">
+          <section id="foundations">
+<h1>Foundations<a class="headerlink" href="#foundations" title="Link to this heading">¶</a></h1>
+<aside class="sidebar">
+<p>You don’t need to read a single word of this page to use Diátaxis effectively or even to understand it properly.</p>
+<p>The only reason for reading it is to have a better appreciation of some of the thinking and theorising behind Diátaxis – <em>why</em> it works, not how it works.</p>
+</aside>
+<p>Diátaxis is successful because it <em>works</em> – it gives both users and creators a better experience of documentation. It makes sense and it feels right.</p>
+<p>However, that’s not enough to be confident in Diátaxis as a theory of documentation. As a theory, it needs to show why it works. It needs to show that there is actually some reason why there are exactly four kinds of documentation for example, and not three or five. It needs to demonstrate rigorous thinking and analysis, and that it stands on a sound theoretical foundation.</p>
+<p>Otherwise, it will be just another useful heuristic approach, and the strongest claim we can make for it is that “it seems to work quite well”.</p>
+<section id="the-underlying-principle">
+<h2>The underlying principle<a class="headerlink" href="#the-underlying-principle" title="Link to this heading">¶</a></h2>
+<p>Diátaxis is based on an understanding of the nature of the structure of skill. That allows us to understand something about the practitioner of a skill, and then have something to say about what guidance is appropriate to their needs.</p>
+<aside class="sidebar">
+<p>On this page I will refer to “guidance”, rather than to “documentation”. Documentation is guidance in written form, and what I have to say here applies to all guidance for skill.</p>
+</aside>
+<p>The key claim of Diátaxis is that skill has certain characteristics, that we can lay out structurally.</p>
+<p>Skill contains particular structures and relationships. At any given time, where a practitioner of skill finds themselves within those structures and relationships points at the corresponding characteristics appropriate and effective guidance will have.</p>
+<p>Skill and guidance can be overlaid upon each other to the extent that the same structure is able to describe both. This page shows how we can work from an understanding of skill to the characteristics that documentation must have, and why there are four distinct kinds, and why they exist in a particular relationship to each other.</p>
+</section>
+<section id="the-nature-of-craft">
+<h2>The nature of craft<a class="headerlink" href="#the-nature-of-craft" title="Link to this heading">¶</a></h2>
+<p>Let’s start with <em>craft</em>. (A craft defines a domain of skill, and for most practical purposes in this discussion we can use words like <em>practice</em>, <em>craft</em> and <em>skill</em> fairly interchangeably.)</p>
+<p>The use of a tool or product is a craft. So is an entire discipline or profession. Using a programming language is a craft, and so is flying a particular aircraft, or simply being a pilot in general.</p>
+<section id="practical-expression-and-conceptual-grasp">
+<h3>Practical expression and conceptual grasp<a class="headerlink" href="#practical-expression-and-conceptual-grasp" title="Link to this heading">¶</a></h3>
+<div class="diataxis-diagram ">
+  <div id="diataxis-diagram-3" class="diagram-root diagram--full diagram--rotated" tabindex="0" role="img" aria-label="Two halves of the map, practical expression and conceptual grasp Above: practical expression, correct action, execution, doing
+Below: truth, knowing, conception" style="--grid-cols: 1fr 1fr; --grid-rows: 38.8889% 22.2222% 38.8889%; --aspect-ratio: 16 / 9;
+            --axis-x-pos: 50.0000%; --axis-y-pos: 50.0000%;
+            --central-row: 2;
+            --type-x-pct: 16.0417%; --type-y-pct: 33.3333%;
+            --purpose-x-pct: 16.0417%; --axis-x-label-pct: 16.0417%; --axis-y-label-pct: 11.1111%;
+            --type-font: 5.4688cqw; --purpose-font: 2.6042cqw;
+            --axis-font: 2.5000cqw; --need-font: 3.1250cqw;
+            --annotation-font: 4.0509cqw;
+            --axis-stroke: max(0.1042cqw, 1px);
+            --guide-v-left: 41.9792%; --guide-v-right: 58.0208%;
+            --guide-h-top: 38.8889%; --guide-h-bottom: 61.1111%;
+            --guide-stroke: max(0.0521cqw, 1px);
+            --annotation-left-x: 41.9792%; --annotation-right-x: 58.0208%;
+            --annotation-top-y: 25.0000%; --annotation-bottom-y: 75.0000%;
+            --cue-size: 3.1250cqw; --cue-border: 0.1562cqw;
+            --cue-dot: 0.6250cqw; --cue-inset: 1.5625cqw;
+            --purpose-ls: 0.1146cqw;">
+  <div class="axis-line x-axis"></div>  <div class="annotation-block annotation-top-half" style="left: 50%; top: var(--annotation-top-y)"><span class="annotation-line">manual</span><span class="annotation-line">correct action</span><span class="annotation-line"><strong>practical expression</strong></span><span class="annotation-line">execution</span><span class="annotation-line">doing</span></div>  <div class="annotation-block annotation-bottom-half" style="left: 50%; top: var(--annotation-bottom-y)"><span class="annotation-line">truth</span><span class="annotation-line">knowing</span><span class="annotation-line"><strong>conceptual grasp</strong></span><span class="annotation-line">conception</span><span class="annotation-line">mental</span></div>  </div>
+</div><p>Any skill (or craft or practice) contains both <strong>practical expression</strong> and <strong>conceptual grasp</strong>.</p>
+<p>Skill contains both, and they are enmeshed in each other, but at any given moment, one of these is the key concern.</p>
+<p>Sometimes what matters is what the pilot <em>does</em> (practices or executes an operation) and sometimes it’s what the pilot <em>knows</em> (the correct heading, what a certain cloud formation indicates). In the fluid realities of any skill – and aviation is no different – the two conditions ceaselessly succeed each other, but they remain clearly distinct: sometimes what matters in skill belongs to the upper half of the diagram, and sometimes to the lower.</p>
+<p>It doesn’t matter very much how we express the distinction between the two domains; there are multiple pairs of ideas that can do the work. Different ways of articulating it might fit better with a particular case.</p>
+</section>
+<section id="development-and-application-of-skill">
+<h3>Development and application of skill<a class="headerlink" href="#development-and-application-of-skill" title="Link to this heading">¶</a></h3>
+<div class="diataxis-diagram ">
+  <div id="diataxis-diagram-4" class="diagram-root diagram--full diagram--rotated" tabindex="0" role="img" aria-label="Two halves of the map, development and application of skill Left: developing skill, becoming good at, being at study
+Right: applying skill, being good at, being at work" style="--grid-cols: 1fr 1fr; --grid-rows: 38.8889% 22.2222% 38.8889%; --aspect-ratio: 16 / 9;
+            --axis-x-pos: 50.0000%; --axis-y-pos: 50.0000%;
+            --central-row: 2;
+            --type-x-pct: 16.0417%; --type-y-pct: 33.3333%;
+            --purpose-x-pct: 16.0417%; --axis-x-label-pct: 16.0417%; --axis-y-label-pct: 11.1111%;
+            --type-font: 5.4688cqw; --purpose-font: 2.6042cqw;
+            --axis-font: 2.5000cqw; --need-font: 3.1250cqw;
+            --annotation-font: 4.0509cqw;
+            --axis-stroke: max(0.1042cqw, 1px);
+            --guide-v-left: 41.9792%; --guide-v-right: 58.0208%;
+            --guide-h-top: 38.8889%; --guide-h-bottom: 61.1111%;
+            --guide-stroke: max(0.0521cqw, 1px);
+            --annotation-left-x: 41.9792%; --annotation-right-x: 58.0208%;
+            --annotation-top-y: 25.0000%; --annotation-bottom-y: 75.0000%;
+            --cue-size: 3.1250cqw; --cue-border: 0.1562cqw;
+            --cue-dot: 0.6250cqw; --cue-inset: 1.5625cqw;
+            --purpose-ls: 0.1146cqw;">
+  <div class="axis-line y-axis"></div>  <div class="annotation-block annotation-left-half" style="left: var(--annotation-left-x); top: 50%"><span class="annotation-line">being at study</span><span class="annotation-line">acquiring potential</span><span class="annotation-line"><strong>development of skill</strong></span><span class="annotation-line">becoming good at</span><span class="annotation-line">practitioner focus</span></div>  <div class="annotation-block annotation-right-half" style="left: var(--annotation-right-x); top: 50%"><span class="annotation-line">being at work</span><span class="annotation-line">exercising potential</span><span class="annotation-line"><strong>application of skill</strong></span><span class="annotation-line">being good at</span><span class="annotation-line">results-focus</span></div>  </div>
+</div><p>Skill is something someone has. A practitioner stands in relation to their practice.</p>
+<p>We acquire and use skill. A practice is something that needs to be both <strong>developed</strong>, and <strong>applied</strong>. Sometimes we are “at work” and sometimes we are “at study”, and so on.</p>
+<p>Once again these are two distinct conditions of the practitioner. In any kind of reality, they are bound up with each other, but that doesn’t mean that we can’t identify them clearly.</p>
+<p>For example, a student pilot who is learning to fly is indeed also actually flying the plane, applying the skills they have acquired so far. But what matters, what we really care about at these times, is the <em>development</em> of their skill. When a pilot is performing their job, what matters is the correct, successful <em>application</em> of their skill. That’s what the point of that activity is (even though it would be a disappointing pilot, however experienced, who failed to develop their skills through their flying).</p>
+<p>As for the other axis, we can quickly identify multiple counterparts that represent this relationship. The particular choice of pair or form of words matters much less than the distinction that they maintain.</p>
+</section>
+</section>
+<section id="the-map-of-the-territory">
+<h2>The map of the territory<a class="headerlink" href="#the-map-of-the-territory" title="Link to this heading">¶</a></h2>
+<p>The distinctions and the counterparts that describe them give us two axes, on which we can lay out a map of the territory of craft.</p>
+<p>I’ve chosen labels that I hope have the most general application, but it should be possible to substitute any of the counterparts suggested above, or find others, and make as much sense.</p>
+<div class="diataxis-diagram ">
+  <div id="diataxis-diagram-5" class="diagram-root diagram--full diagram--rotated" tabindex="0" role="img" aria-label="The territory of craft as a two-dimensional map The map is defined by two axes that divide it into four quadrants.
+Above and below, practical expression versus conceptual grasp.
+Left and right, the development of skill versus application of skill." style="--grid-cols: 1fr 1fr; --grid-rows: 38.8889% 22.2222% 38.8889%; --aspect-ratio: 16 / 9;
+            --axis-x-pos: 50.0000%; --axis-y-pos: 50.0000%;
+            --central-row: 2;
+            --type-x-pct: 16.0417%; --type-y-pct: 33.3333%;
+            --purpose-x-pct: 16.0417%; --axis-x-label-pct: 16.0417%; --axis-y-label-pct: 11.1111%;
+            --type-font: 5.4688cqw; --purpose-font: 2.6042cqw;
+            --axis-font: 2.5000cqw; --need-font: 3.1250cqw;
+            --annotation-font: 7.2917cqw;
+            --axis-stroke: max(0.1042cqw, 1px);
+            --guide-v-left: 41.9792%; --guide-v-right: 58.0208%;
+            --guide-h-top: 38.8889%; --guide-h-bottom: 61.1111%;
+            --guide-stroke: max(0.0521cqw, 1px);
+            --annotation-left-x: 41.9792%; --annotation-right-x: 58.0208%;
+            --annotation-top-y: 25.0000%; --annotation-bottom-y: 75.0000%;
+            --cue-size: 3.1250cqw; --cue-border: 0.1562cqw;
+            --cue-dot: 0.6250cqw; --cue-inset: 1.5625cqw;
+            --purpose-ls: 0.1146cqw;">
+  <div class="axis-line x-axis"></div>  <div class="axis-line y-axis"></div>  <div class="slot axis-label-top">
+<span class="axis">Practical expression</span>  </div>
+  <div class="slot axis-label-bottom">
+<span class="axis">Conceptual grasp</span>  </div>
+  <div class="slot axis-label-left">
+<span class="axis">Development of skill</span>  </div>
+  <div class="slot axis-label-right">
+<span class="axis">Application of skill</span>  </div>
+  </div>
+</div><p>The vertical axis concerns the nature of skill itself. The horizontal axis concerns our relation to skill.</p>
+<p>It’s a <em>complete</em> map. There are only two dimensions, and they don’t just cover the entire territory, they define it. This is why there are necessarily four quarters to it, and there could not be three, or five. It is not an arbitrary number.</p>
+</section>
+<section id="what-the-map-can-tell-us">
+<h2>What the map can tell us<a class="headerlink" href="#what-the-map-can-tell-us" title="Link to this heading">¶</a></h2>
+<p>If these axes represent a good map of the territory of craft, then what can we say about the guidance or documentation that is appropriate to what we find in it?</p>
+<p>In reality, there is little that we can read <em>directly</em> from the map. For the horizontal axis, we can say for example that <em>development of skill</em> demands guidance that <em>serves the development of skill</em>. Which is true, but it’s not exactly informative.</p>
+<aside class="sidebar">
+<p>It’s not even the kind of thing we should <em>want</em> to read off a map.</p>
+</aside>
+<p>We get a little further with the vertical axis. We can sense strongly and clearly that guidance that <em>directs action</em> is appropriate to <em>doing</em>, and that guidance that <em>describes what is the case</em> is appropriate to thinking. We can see immediately what <em>form</em> they must have to serve the corresponding axes of skill – so that’s a little more than we get for the other axis, but it’s still not very much.</p>
+<p><strong>We shouldn’t expect more.</strong> That’s not the point of the map at all. To discover and understand what forms of guidance or documentation are appropriate and effective is work we have to do, based on our understanding of human beings. We’ll never close the book on the subject.</p>
+<p>What the map does point out is how the practitioner of skill finds themselves in four fundamentally distinct conditions, in the four quadrants described by the two axes. And, they are not just four distinct conditions: they have a structural relationship to each other. This is indeed new, interesting and informative.</p>
+<p>In turn, even though we can’t directly discover precisely what the guidance that fits must do, we can see the combination of characteristics that belongs to each quadrant. We can see that the quadrants indicate four fundamentally different kinds of guidance to address these conditions of the practitioner. And, we can see how the structural relationships that hold for skill also hold for guidance, and that they map on to each other.</p>
+</section>
+<section id="documentation-that-answers-to-needs">
+<h2>Documentation that answers to needs<a class="headerlink" href="#documentation-that-answers-to-needs" title="Link to this heading">¶</a></h2>
+<p>The map of the territory of craft is what gives us the familiar Diátaxis map of documentation. We can see what kind of guidance belongs in each quadrant, and from that we can identify clearly the documentation that can provide it.</p>
+<p>What belongs is what fits, what aligns with the characteristics of skill.</p>
+<div class="diataxis-diagram ">
+  <div id="diataxis-diagram-6" class="diagram-root diagram--full diagram--rotated" tabindex="0" role="img" aria-label="The territory of craft as a two-dimensional map Different forms of guidance fit into each quadrant." style="--grid-cols: 1fr 1fr; --grid-rows: 38.8889% 22.2222% 38.8889%; --aspect-ratio: 16 / 9;
+            --axis-x-pos: 50.0000%; --axis-y-pos: 50.0000%;
+            --central-row: 2;
+            --type-x-pct: 16.0417%; --type-y-pct: 33.3333%;
+            --purpose-x-pct: 16.0417%; --axis-x-label-pct: 16.0417%; --axis-y-label-pct: 11.1111%;
+            --type-font: 5.4688cqw; --purpose-font: 2.6042cqw;
+            --axis-font: 2.5000cqw; --need-font: 3.1250cqw;
+            --annotation-font: 7.2917cqw;
+            --axis-stroke: max(0.1042cqw, 1px);
+            --guide-v-left: 41.9792%; --guide-v-right: 58.0208%;
+            --guide-h-top: 38.8889%; --guide-h-bottom: 61.1111%;
+            --guide-stroke: max(0.0521cqw, 1px);
+            --annotation-left-x: 41.9792%; --annotation-right-x: 58.0208%;
+            --annotation-top-y: 25.0000%; --annotation-bottom-y: 75.0000%;
+            --cue-size: 3.1250cqw; --cue-border: 0.1562cqw;
+            --cue-dot: 0.6250cqw; --cue-inset: 1.5625cqw;
+            --purpose-ls: 0.1146cqw;">
+  <div class="axis-line x-axis"></div>  <div class="axis-line y-axis"></div>  <div class="slot axis-label-top">
+<span class="axis label-swappable">Practical expression</span><span class="axis label-alt">Directs action</span>  </div>
+  <div class="slot axis-label-bottom">
+<span class="axis label-swappable">Conceptual grasp</span><span class="axis label-alt">Describes what is</span>  </div>
+  <div class="slot axis-label-left">
+<span class="axis label-swappable">Development of skill</span><span class="axis label-alt">Serves development of skill</span>  </div>
+  <div class="slot axis-label-right">
+<span class="axis label-swappable">Application of skill</span><span class="axis label-alt">Serves application of skill</span>  </div>
+  <div class="slot type type-top-left">
+<span class="type label-alt">Tutorials</span>  </div>
+  <div class="slot type type-top-right">
+<span class="type label-alt">How-to guides</span>  </div>
+  <div class="slot type type-bottom-left">
+<span class="type label-alt">Explanation</span>  </div>
+  <div class="slot type type-bottom-right">
+<span class="type label-alt">Reference</span>  </div>
+  <div class="slot purpose purpose-top-left">
+<span class="purpose label-alt">Learning-oriented</span>  </div>
+  <div class="slot purpose purpose-top-right">
+<span class="purpose label-alt">Goal-oriented</span>  </div>
+  <div class="slot purpose purpose-bottom-left">
+<span class="purpose label-alt">Understanding-oriented</span>  </div>
+  <div class="slot purpose purpose-bottom-right">
+<span class="purpose label-alt">Information-oriented</span>  </div>
+  <div class="slot need need-top-left">
+<span class="need label-swappable">a guided learning experience</span>  </div>
+  <div class="slot need need-top-right">
+<span class="need label-swappable">expert guidance and direction</span>  </div>
+  <div class="slot need need-bottom-left">
+<span class="need label-swappable">discussion that offers insight</span>  </div>
+  <div class="slot need need-bottom-right">
+<span class="need label-swappable">reliable information</span>  </div>
+  <div class="advert-cue">
+    <div class="cue-ring"></div>
+    <div class="cue-pulse"><i></i><i></i><i></i></div>
+  </div>  </div>
+</div></section>
+<section id="working-with-clusters-of-meaning">
+<h2>Working with clusters of meaning<a class="headerlink" href="#working-with-clusters-of-meaning" title="Link to this heading">¶</a></h2>
+<p>In most languages, words tend to fall quite awkwardly across some of the boundaries we are trying to work with.</p>
+<p>For example, Diátaxis refers to “practical expression” as an aspect of skill that’s opposed to “conceptual grasp”. But theory and concept are <em>part of</em> practice, not opposed to it. Their counterpart is <em>action</em>, and the truth is that if it were not so hideous, “actional expression” would be more accurate than “practical expression”.</p>
+<p>But rather than reaching for strained and ugly ways of speaking to avoid natural language’s ambiguities and shades of meaning, it’s better to allow clusters of meaning and association to do the work.</p>
+<p>That’s why we use so many different words, metaphors and images in Diátaxis to express this rather small collection of ideas. They form <em>clusters of meaning</em>. It’s not just more accessible to the intuition and imagination than any pinned-down set of rigidly precise terms could ever be, but also genuinely more useful.</p>
+<p><em>Practical expression</em> versus <em>conceptual grasp</em>, <em>action</em> versus <em>theory</em>, <em>doing</em> versus <em>thinking</em> – they’re not precisely the same pairs, but they place us in the same territory; similarly, <em>development</em> versus <em>application</em> of skill, <em>being at “study”</em> rather than <em>being at work</em> and so on.</p>
+<p>We need to be able to reach for multiple different ways of articulating these meanings, because different ones will be right for the case or perspective we’re speaking of.</p>
+<p>There might be shades of meaning around the clusters and the words in them, but their centre of gravity is clear. People are intelligent and imaginative. They will find their own connections and anchors in them, and that is much more valuable than having precise terms for every idea.</p>
+<p>With that in mind, you should find your own connections and related meaning in these diagrams.</p>
+</section>
+</section>
+
+        </article>
+      </div>
+      <footer>
+        
+        <div class="related-pages">
+          <a class="next-page" href="../map/">
+              <div class="page-info">
+                <div class="context">
+                  <span>Next</span>
+                </div>
+                <div class="title">The map</div>
+              </div>
+              <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
+            </a>
+          <a class="prev-page" href="../theory/">
+              <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
+              <div class="page-info">
+                <div class="context">
+                  <span>Previous</span>
+                </div>
+                
+                <div class="title">Understanding Diátaxis</div>
+                
+              </div>
+            </a>
+        </div>
+        <div class="bottom-of-page">
+          <div class="left-details">
+            <div class="copyright">
+                Copyright &#169; Daniele Procida
+            </div>
+            Made with 
+            <a href="https://github.com/pradyunsg/furo">Furo</a>
+            
+          </div>
+          <div class="right-details">
+            
+          </div>
+        </div>
+        
+      </footer>
+    </div>
+    <aside class="toc-drawer">
+      
+      
+      <div class="toc-sticky toc-scroll">
+        <div class="toc-title-container">
+          <span class="toc-title">
+            On this page
+          </span>
+        </div>
+        <div class="toc-tree-container">
+          <div class="toc-tree">
+            <ul>
+<li><a class="reference internal" href="#">Foundations</a><ul>
+<li><a class="reference internal" href="#the-underlying-principle">The underlying principle</a></li>
+<li><a class="reference internal" href="#the-nature-of-craft">The nature of craft</a><ul>
+<li><a class="reference internal" href="#practical-expression-and-conceptual-grasp">Practical expression and conceptual grasp</a></li>
+<li><a class="reference internal" href="#development-and-application-of-skill">Development and application of skill</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#the-map-of-the-territory">The map of the territory</a></li>
+<li><a class="reference internal" href="#what-the-map-can-tell-us">What the map can tell us</a></li>
+<li><a class="reference internal" href="#documentation-that-answers-to-needs">Documentation that answers to needs</a></li>
+<li><a class="reference internal" href="#working-with-clusters-of-meaning">Working with clusters of meaning</a></li>
+</ul>
+</li>
+</ul>
+
+          </div>
+        </div>
+      </div>
+      
+      
+    </aside>
+  </div>
+</div><script src="../_static/documentation_options.js?v=e62b3c2e"></script>
+    <script src="../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../_static/scripts/furo.js?v=46bd48cc"></script>
+    <script src="../_static/design-tabs.js?v=f930bc37"></script>
+    <script src="../_static/language-switcher.js?v=9aadebbf"></script>
+    </body>
+</html>
